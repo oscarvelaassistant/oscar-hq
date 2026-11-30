@@ -2,11 +2,19 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov and 30 Nov 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 31 posts: 13 from likes and bookmarks, 11 found only in the chat, 7 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 3 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 32 posts: 13 from likes and bookmarks, 11 found only in the chat, 8 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 4 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 31 of 31. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 32 of 32. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
 
 ## Displays and e-ink
+
+### @kenw_2
+
+![kenw_2: A small square screen stacked on a transparent cube with an underwater scene, on a black base](images/2127122514673643933.jpg)
+
+- What: A desk device in three stacked parts: a small square screen with a white bezel on top, showing a line drawing of a cup; a transparent cube in the middle with a colourful underwater scene (fish, jellyfish, plants); and a plain black rectangular base. It sits on a laptop. An overlay caption in Chinese reads "你已经35岁啦 不要再买一些没用的东西了" (you are already 35, stop buying useless things). The author writes "把底座再做好看点，不要太贵，take my money" (make the base look nicer, don't make it too expensive, take my money). Image is the video's first frame.
+- Link: https://x.com/kenw_2/status/2127122514673643933
+- Source: sent by Oscar in the Innovator chat, 30 Nov 2026
 
 ### @huntie
 
@@ -277,12 +285,12 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 31 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 32 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
-- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 31 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
+- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 32 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
 - **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post and the AirPlay speaker PCB all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app" appear in 4 posts and in Oscar's comments.
 - **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot.
@@ -290,6 +298,6 @@ Observation from these 31 posts, not a measurement and not a forecast. Each patt
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, and the @JadenCoyer desk cube).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, and the @kenw_2 stacked display).
 
 
