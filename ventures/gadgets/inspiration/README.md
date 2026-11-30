@@ -2,9 +2,9 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov and 30 Nov 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 29 posts: 13 from likes and bookmarks, 11 found only in the chat, 5 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 1 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 30 posts: 13 from likes and bookmarks, 11 found only in the chat, 6 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 2 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 29 of 29. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 30 of 30. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
 
 ## Displays and e-ink
 
@@ -202,6 +202,14 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 - Link: https://x.com/interiorsuckerr/status/2126805837658423597
 - Source: sent by Oscar in the Innovator chat, 30 Nov 2026
 
+### @mehul
+
+![mehul: 2017 homemade vacuum robot beside a 2026 finished floor robot](images/2126458208856527316.jpg)
+
+- What: A split video frame labelled 2017 and 2026. On the left, a homemade wheeled wooden platform carrying a blue handheld vacuum, a hose and a floor nozzle. On the right, a low, rounded white-and-black robot with a large circular warm light on its side, on a polished floor. The author writes "how it started vs. how it's going", "from an ugly project to a loved robot", and invites hardware founders to quote-post their V1 versus now. Image is the video's first frame.
+- Link: https://x.com/mehul/status/2126458208856527316
+- Source: sent by Oscar in the Innovator chat, 30 Nov 2026
+
 ### @womp3D
 
 ![womp3D: Unusual 3D printing, captioned "not your average 3d printing" (a black printed b](images/2125998015592726811.jpg)
@@ -261,19 +269,19 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 29 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 30 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
-- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 29 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
+- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 30 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
 - **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post and the AirPlay speaker PCB all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app" appear in 4 posts and in Oscar's comments.
-- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US.
+- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot.
 - **Gap.** No lighting post was found in likes, bookmarks or the chat. It is a gap in the saved material, not a statement about demand.
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, and the @audrlo production-robot post).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, and the @mehul 2017-versus-2026 robot post).
 
 
