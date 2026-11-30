@@ -2,9 +2,9 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov and 30 Nov 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 35 posts: 13 from likes and bookmarks, 11 found only in the chat, 11 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 27 posts: 5 from likes and bookmarks, 11 found only in the chat, 11 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 35 of 35. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 27 of 27. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
 
 ## Displays and e-ink
 
@@ -163,64 +163,11 @@ Images: 35 of 35. Each is the first photo of the post, or the first frame of its
 - Link: https://x.com/yitong/status/2116952646406041615
 - Source: DM, sent by Fionn, 2 Nov 2026
 
-## Art objects
+## Lighting
 
-### @pmamtraveller
+None found. Observation: nothing about lighting appears in the likes, bookmarks or chat.
 
-![pmamtraveller: "Each Bird Needs Freedom", a doll made around 2013 by Lithuanian dollmaker Dorot](images/2124080717508587904.jpg)
-
-- What: "Each Bird Needs Freedom", a doll made around 2013 by Lithuanian dollmaker Dorote Zaukaite.
-- Link: https://x.com/pmamtraveller/status/2124080717508587904
-- Source: like, 21 Nov 2026
-
-### @pmamtraveller
-
-![pmamtraveller: Corsican vendetta knife with floral detail on the handle.](images/2124079010317508699.jpg)
-
-- What: Corsican vendetta knife with floral detail on the handle.
-- Link: https://x.com/pmamtraveller/status/2124079010317508699
-- Source: like, 21 Nov 2026
-
-### @pmamtraveller
-
-![pmamtraveller: Ceramic pieces designed by artist Gab Bois (an ashtray with blue mosaic tiles in](images/2123854155856880066.jpg)
-
-- What: Ceramic pieces designed by artist Gab Bois (an ashtray with blue mosaic tiles in the photo).
-- Link: https://x.com/pmamtraveller/status/2123854155856880066
-- Source: like; DM, sent by Oscar, 20 Nov 2026
-- Comment: "Man I love ceramics"
-
-### @wana_visualss
-
-![wana_visualss: Statue of Queen Zenobia in the Mediterranean Sea, Latakia, Syria.](images/2123544537419194476.jpg)
-
-- What: Statue of Queen Zenobia in the Mediterranean Sea, Latakia, Syria.
-- Link: https://x.com/wana_visualss/status/2123544537419194476
-- Source: like, 19 Nov 2026
-
-### @pmamtraveller
-
-![pmamtraveller: Bronze sculptures by Scottish sculptor Philip Jackson: cloaked figures in wide h](images/2122938259906994637.jpg)
-
-- What: Bronze sculptures by Scottish sculptor Philip Jackson: cloaked figures in wide hats or hoods with small gilded masks.
-- Link: https://x.com/pmamtraveller/status/2122938259906994637
-- Source: like, 18 Nov 2026
-
-### @pmamtraveller
-
-![pmamtraveller: "Le Roi (The King)" by sculptor Arsen Avetissian.](images/2121669740770849167.jpg)
-
-- What: "Le Roi (The King)" by sculptor Arsen Avetissian.
-- Link: https://x.com/pmamtraveller/status/2121669740770849167
-- Source: like and bookmark, 14 Nov 2026
-
-### @artinsociety
-
-![artinsociety: 2,300-year-old bronze head of Thracian king Seuthes III with alabaster and glass](images/2119704977648365754.jpg)
-
-- What: 2,300-year-old bronze head of Thracian king Seuthes III with alabaster and glass-paste eyes (National Museum of Archaeology, Sofia).
-- Link: https://x.com/artinsociety/status/2119704977648365754
-- Source: like, 9 Nov 2026
+## Other
 
 ### @g3p_graph
 
@@ -230,12 +177,6 @@ Images: 35 of 35. Each is the first photo of the post, or the first frame of its
 - Link: https://x.com/g3p_graph/status/2113587717259075882
 - Source: DM, sent by Oscar, 24 Oct 2026
 - Comment: "His typa shit but for robots that could fit anyone"
-
-## Lighting
-
-None found. Observation: nothing about lighting appears in the likes, bookmarks or chat.
-
-## Other
 
 ### @interiorsuckerr
 
@@ -270,13 +211,6 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 - Source: DM, sent by Fionn, 18 Nov 2026
 - Comment: Fionn: Gorgeous design. Oscar: like unironically bro
 
-### @pmamtraveller
-
-![pmamtraveller: Concept artworks by Safdar Ali Mirza: creature heads designed after axes and han](images/2122893427323056464.jpg)
-
-- What: Concept artworks by Safdar Ali Mirza: creature heads designed after axes and hand tools.
-- Link: https://x.com/pmamtraveller/status/2122893427323056464
-- Source: like, 18 Nov 2026
 
 ### @kevintwohy
 
@@ -312,12 +246,12 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 35 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 27 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
-- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 35 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
+- **Ceramics and hand-made objects.** Oscar said "Man I love ceramics" on a Gab Bois post that sat in the Art objects group. That group, and a separate post of concept drawings of a hammer-like creature, were dropped on 30 Nov at Oscar's request. The preference for ceramics stands; it is no longer a pattern in the remaining posts.
 - **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, the lit moon disc that cycles through lunar phases, the lit Earth sphere that moves from day to night, and the Puff flash drive that plays pixel animations behind its gem all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app" appear in 4 posts and in Oscar's comments.
 - **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot.
