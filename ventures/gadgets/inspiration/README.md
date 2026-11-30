@@ -2,11 +2,20 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov and 30 Nov 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 32 posts: 13 from likes and bookmarks, 11 found only in the chat, 8 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 4 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 33 posts: 13 from likes and bookmarks, 11 found only in the chat, 9 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 5 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 32 of 32. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 33 of 33. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
 
 ## Displays and e-ink
+
+### @DuaneKing
+
+![DuaneKing: A palm-sized lit moon disc that cycles through lunar phases](images/2127139084430942416.jpg)
+
+- What: A palm-sized circular disc with a stippled, moon-like surface and a cream cable at the edge, held in a hand. The video shows the lit face cycling through moon phases, from nearly full to dark. The caption is a row of moon-phase emojis. Image is the video's first frame (nearly full).
+- Link: https://x.com/DuaneKing/status/2127139084430942416
+- Source: sent by Oscar in the Innovator chat, 30 Nov 2026
+- Archetype: E4. Something slow to watch (the lit electronic version; the archetype file marks a motorised or electronic version as Stretch).
 
 ### @kenw_2
 
@@ -285,19 +294,19 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 32 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 33 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
-- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 32 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
-- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post and the AirPlay speaker PCB all add one small smart function to an ordinary object.
+- **Ceramics and hand-made objects.** The one material Oscar says he loves outright is ceramics ("Man I love ceramics", Gab Bois). The Art objects group (8 of 33 posts, 5 of them from @pmamtraveller) leans to sculpture, dolls, bronze and illustration rather than product design.
+- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, and the lit moon disc that cycles through lunar phases all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app" appear in 4 posts and in Oscar's comments.
 - **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot.
 - **Gap.** No lighting post was found in likes, bookmarks or the chat. It is a gap in the saved material, not a statement about demand.
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, and the @kenw_2 stacked display).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, and the @DuaneKing moon disc).
 
 
