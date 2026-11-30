@@ -1,72 +1,69 @@
-# Innovator morning brief, Friday 27 November 2026
+# Innovator morning brief, Monday 30 November 2026
 
-Written about 05:40 Madrid. Times Europe/Madrid. Covers Thu 26 Nov brief to now.
+Written about 05:42 Madrid. Times Europe/Madrid. Covers Fri 27 Nov brief to now.
 
 ## Where we are
-New lead since yesterday 11:48: promptable AI gadgets under one premium brand (cheap China hardware, premium design, AI software). R-T-SAN is set aside to Mon 7 Dec. Your next work block is Sat 28 Nov, 90 min: the gadget catalogue (6 to 8 ideas, render, one line, target price, hero on page one) for a coffee next week with a possible angel from Shenzhen (Fionn only set up the call; gadgets is your solo project, corrected 27 Nov 07:33). HQ wrote the coffee prep brief (ventures/gadgets/angel-coffee-prep.md) and is idle. Nothing spent (HQ: API 0.00 EUR this month).
+Gadgets is the lead: one premium brand, a multi-category collection of decorations, gadgets and objects; PersonalPress is out of it (decided Fri 27 Nov 09:57). Your solo project. The Sat 28 Nov catalogue block did not lock 6 to 8 objects; instead you ran two rounds of persona idea batches (28 and 29 Nov). Pitch deck is at v4. Today 07:00 is the 20 min block you set to close the funnel: palette, hero, entry gift. R-T-SAN set aside to Mon 7 Dec. Nothing spent.
 
 ## Open questions
-- When is the coffee, and has she invested before? Not recorded; her investment history is a question for the coffee itself.
-- Do Emergent Ventures, Antler and Powerhouse still make sense now that R-T-SAN is set aside? Their drafts pitch R-T-SAN.
-- Did you check projetrefonte.com yesterday? Not recorded.
-- Did Emergent Ventures and EF Bridge go in? Still unrecorded.
+- When is the angel coffee? Still no date recorded. It was "next week", which is this week.
+- Antler video rule check is due today; is Antler still worth it with R-T-SAN set aside? Its draft pitches R-T-SAN.
+- Emergent Ventures revisit was due Sun 29 Nov. Not recorded.
+- Paul and Pietro roles (PersonalPress): overdue since Tue 17 Nov, due again Mon 1 Dec.
 
 ## Roadmap progress
-roadmap.md still describes Pocket Factory as sole focus (13 Nov). The gadgets pivot and the catalogue decision of 26 Nov replace that; the roadmap has not been rewritten. Gadgets has no step list yet beyond Saturday's catalogue and the coffee. PersonalPress runs as the hero's software (the e-ink display showing the PersonalPress paper was my hero pick).
+roadmap.md still says Pocket Factory sole focus (13 Nov). Real path today: gadgets catalogue, deck, angel coffee, ARESA clause, pre-orders before paying suppliers. Not rewritten yet; a rewrite is a morning-hour job once the hero is locked.
 
-## Done since yesterday's brief
-- Thu 26 05:31: gadget brand idea logged in brainstorm.md (from your 25 Nov calls) (8190ad2).
-- Thu 26 11:48: gadgets pivot decided, R-T-SAN set aside, revisit Mon 7 Dec (4273afe).
-- Thu 26 11:51: catalogue first, not hero only, because of the angel coffee (ef3674f).
-- Thu 26 midday and evening: HQ wrote the angel coffee prep brief: discovery coffee, not a raise; five questions; no number, no equity, no files handed over; ARESA contract checklist with Ley 24/2015 arts. 15 to 19 and Estatuto art. 21 (pushed at 9e0dbf0 after the midday push was denied again).
-- HQ queue empty. Waiting on your Saturday catalogue.
+## Done since Friday's brief
+- Fri 27: decision, the flagship is the brand concept, PersonalPress out (09:58). Deck v1, v2, v3, v4 built and rendered (09:01 to 14:03). Inspiration list of saved X posts grouped by category (12:35).
+- Fri 27 21:08: brainstorm logged the 26 Nov gadgets call (displays first, then the 10,000 lumen lamp, Pinterest palette, pre-orders).
+- Sat 28 08:03 to 08:36: Wall and decor posts removed at your request; The Scout and the @audrlo post added; deck v4 re-rendered (list at 28 posts).
+- Sat 28 20:40: idea round 1, six personas merged (ventures/gadgets/ideas-2026-11-28/).
+- Sun 29 00:49: idea round 2, ten personas, 30 ideas (ventures/gadgets/ideas-2026-11-29/). Claude's top 5: Petrichor Tile, Struck Bowl, Float Stone, Weather Bet, Miniatures.
+- HQ runs Sat and Sun: nothing new, queue empty.
 
 ## Threads in play
 | Thread | State | Next | Source |
 |---|---|---|---|
-| Gadget catalogue | Decided, not started | Sat 28 Nov, 90 min | decisions.md, 26 Nov 11:51 |
-| Angel coffee | Prep brief ready, no date | Sat catalogue first | angel-coffee-prep.md |
-| ARESA contract | Unread, checklist ready | Decision 1 | angel-coffee-prep.md |
-| PersonalPress | Site live, HQ idle | Decision 2 | HQ report 26 Nov evening |
-| PersonalPress backend and voice | Parked | Mon 1 Dec | brief 26 Nov |
-| Emergent Ventures | Outcome unknown | Sun 29 Nov | brief 26 Nov |
-| Antler ONE Berlin | Video rule unconfirmed | Mon 30 Nov | HUB note 22 Nov |
+| Gadgets hero, palette, gift | Two idea rounds done | Today 07:00, 20 min | ideas-2026-11-29/README.md |
+| Gadgets deck | v4 rendered | After hero lock | pitch-deck-v4/README.md |
+| Angel coffee | Prep brief ready, no date | This week | angel-coffee-prep.md |
+| ARESA contract | Unread | Fri 4 Dec | decisions.md, 26 Nov |
+| Antler ONE Berlin | Video rule unchecked | Today | HUB note 22 Nov |
+| Emergent Ventures | Outcome unknown | Was Sun 29 | brief 26 Nov |
 | Powerhouse | Not sent | Mon 1 Dec | HQ report 24 Nov |
-| Paul and Pietro roles | Overdue since Tue 17 Nov | Mon 1 Dec | decisions.md D-016 |
-| R-T-SAN | Set aside | Mon 7 Dec | decisions.md, 26 Nov 11:48 |
+| PersonalPress | Site live, HQ idle | Mon 1 Dec backend and voice | brief 26 Nov |
+| Paul and Pietro roles | Overdue since 17 Nov | Mon 1 Dec | decisions.md D-016 |
+| R-T-SAN | Set aside | Mon 7 Dec | decisions.md, 26 Nov |
 | Crowd control | Parked since 13 Nov | Market note below | decisions.md D-011 |
 
 ## Tasks and due dates
-- Today 07:00 to 08:00: morning hour.
-- Today: HQ runs 08:00, 12:00, 21:00.
-- Sat 28 Nov: gadget catalogue, 90 min.
-- Sun 29 Nov: Emergent Ventures revisit. Mon 30 Nov: Antler video check.
+- Today 07:00 to 07:20: gadgets palette, hero, entry gift.
+- Today: Antler video check. HQ runs 08:00, 12:00, 21:00.
 - Mon 1 Dec: Powerhouse, Paul and Pietro roles, PersonalPress backend and voice.
-- Fri 4 Dec: ARESA outside-work clause (decisions.md). Next week, no date: angel coffee. Mon 7 Dec: R-T-SAN revisit.
-- Overdue: Paul and Pietro roles (17 Nov). Market map verdict (18 Nov) belongs to R-T-SAN; my read is it waits for 7 Dec.
+- Fri 4 Dec: ARESA outside-work clause. This week, no date: angel coffee. Mon 7 Dec: R-T-SAN revisit.
+- Overdue: Paul and Pietro roles (17 Nov), Emergent Ventures revisit (29 Nov), gadgets catalogue (28 Nov).
 
 ## Decisions for today (Oscar picks the focus)
-Corrected 27 Nov 07:33: the Fionn decision is removed. Gadgets is Oscar's solo project; Fionn only set up the angel call and has no role or stake.
-1. Read the ARESA contract before the coffee instead of by Fri 4 Dec? Pick: yes, 15 min this weekend with HQ's checklist. The coffee may land before 4 Dec, and the brief says no money talk before the read. Default: Fri 4 Dec as decided. Reversible.
-2. PersonalPress this week: separate build or the hero's software? Pick: the hero's software, no separate HQ task until the catalogue is done. One build, not two. Default: PersonalPress idle, backend fork Mon 1 Dec. Reversible.
+1. Close the gadgets idea funnel: lock palette, hero and entry gift? Pick: yes. E-ink frame as hero, Petrichor Tile as entry gift, palette of two neutrals, one deep tone, one accent. 46 ideas on paper is enough; the coffee needs a page, not a list. Default if undecided: exactly that set, editable later. Reversible.
+2. ARESA clause: read it before the coffee rather than by Fri 4 Dec? Pick: yes, 15 min by Wed 2 Dec with HQ's checklist. The coffee may land before Friday. Default: Fri 4 Dec as decided. Reversible.
+3. Antler, Emergent Ventures, Powerhouse: chase them now? Pick: hold all three until the R-T-SAN revisit on Mon 7 Dec; their drafts pitch a venture that is set aside. Default: hold. Reversible.
 
 ## Pattern
-Third lead in a month: crowd control parked 13 Nov (D-011), R-T-SAN chosen 13 Nov and set aside 26 Nov (gadgets pivot), now gadgets. I challenged once yesterday; your call stands. What I watch: Saturday's catalogue actually gets made.
+Fri 27 I watched for the Saturday catalogue. It became two idea rounds instead (28 and 29 Nov), same move as more research before a call. More ideas felt like progress. Today's 20 minutes is the cut.
 
 ## Market note (France first)
-- France, Thu 26 Nov: about 2,000 students rallied outside the Pantheon in Paris for more university places, higher grants and staff pay, part of nationwide strikes; a Christmas tree caught fire during the rally, cause disputed (X News, https://x.com/i/trending/2126124789945242065).
-- France, Sat 21 Nov: sixth straight weekend of cost-of-living protests with charges, vehicle fires and arrests in Paris, Marseille and Bordeaux (X News, https://x.com/i/trending/2124188303234900408). Nothing newer on the street in X News this morning.
-- US, Wed 25 Nov: about 200 pro-Palestine protesters and about 200 counter-protesters clashed outside a Brooklyn deli; shoving at police barricades (X News, https://x.com/i/trending/2125763525050335312).
-- US, St. Paul: ICE agents used pepper spray and pepper balls on a crowd with rocks and sticks during an arrest (X News, https://x.com/i/trending/2126065059822809560). Date unclear, see flags.
-- My read, opinion not data: the French unrest is broadening from cost of living to students. Still a thin week for hard procurement numbers.
+- France, Sat 28 Nov: a feminist collective, Lacrymos de Sang, says it gathered over 9,200 testimonies from women and girls exposed to tear gas in France's October protests, with 94% reporting gynecological symptoms. Self-reported survey, not a clinical study (X News, https://x.com/i/trending/2126325392684564977).
+- France, Thu 26 Nov: students and unions marched Bastille to Pantheon for university places and grants; a Christmas tree outside the Pantheon was set on fire around 16:30 (X News, https://x.com/i/trending/2126124789945242065).
+- US, 27 to 28 Nov: 31 Sunrise Movement activists arrested at the Krome ICE centre gate in Miami after dispersal orders; blockades in Chicago too (X News, https://x.com/i/trending/2126505386035593368).
+- UK, Sun 29 Nov: masked Patriot Platform group protested the BBC at MediaCityUK, Salford; Greater Manchester Police monitored the 45 min event (X News, https://x.com/i/trending/2127033225264398349).
+- My read, opinion not data: the tear gas health claims are the France story to watch. Pressure on CS gas is the opening any alternative crowd-control tool needs. No procurement numbers this week.
 
 ## Flags
-- Decision codes clash: HQ says D-017 was already its code for the DailyDigest setup page decision (16 Nov); I used D-017 and D-018 for the gadgets pivot and catalogue. Use titles. HQ's next number is now 19.
-- ARESA timing: decisions.md says check the outside-work clause by Fri 4 Dec; the prep brief says before any money talk, and the coffee is "next week". Could clash.
-- parked.md: HQ asks me to record ads and pre-orders, and R-T-SAN there (Fionn's role dropped: he has none, corrected 27 Nov 07:33), but parked.md is read-only for me. Needs Claude or Vela.
-- HQ midday push: HQ's 26 Nov evening report says five lost in a row (22 to 26 Nov); its morning run corrected the count to nine. The two counts disagree.
-- Estatuto art. 21.1: the prep brief cites a new wording from 19 Nov 2026 (Real Decreto-ley 39/2026), read on a secondary site only, not the BOE. Verify before relying on it.
-- St. Paul story: X News summary says 25 Nov 2025, posted 26 Nov 2026. Date unconfirmed.
-- roadmap.md and powerhouse-message.md still say Pocket Factory; the venture changed twice since.
-- decisions.md has no line for EF Bridge, Emergent Ventures, the PersonalPress rename, the voice pick or closing task 004.
-- parked.md revisit dates still 7 Nov, twenty days stale.
+- Journal memory has two versions of today's 07:00 block: 15 min palette only (28 Nov) and 20 min palette, hero, gift (29 Nov). I used the later one.
+- Memory says round 1 produced 178 ideas; the round 1 README is a merge without a single count up top. Check before quoting a number.
+- roadmap.md still says Pocket Factory; the venture changed twice since.
+- HQ midday reports on 28 and 29 Nov were "restored from the HUB note" by the evening run. The midday push problem continues.
+- Decision code clash from Friday stands (D-017 used twice). Use titles.
+- parked.md revisit dates still 7 Nov; read-only for me.
+- Lacrymos de Sang figures come from an X News summary only; primary source not checked.
