@@ -1,10 +1,42 @@
 # Gadgets inspiration: posts Oscar keeps saving
 
-Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov and 30 Nov 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
+Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov, 30 Nov and 1 Dec 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov and 30 Nov. 27 posts: 5 from likes and bookmarks, 11 found only in the chat, 11 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov, 30 Nov and 1 Dec. 30 posts: 5 from likes and bookmarks, 11 found only in the chat, 14 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov, 3 on 1 Dec). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 27 of 27. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 30 of 30. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+
+## Displays and e-ink
+
+### @DuaneKing (two Earth domes)
+
+![DuaneKing: Two palm-sized Earth spheres on a laptop, one lit and one dark, synced as a pair](images/2127580335202533863.jpg)
+
+- What: Two palm-sized spheres sit on a laptop, each with a white cable. In the first frame one shows a lit Earth and the other is dark; later in the video the lighting moves so the two faces stay opposite (day on one, night on the other). The author writes "You can't see both sides of the Earth at once. Now I can," and "Two ESP32-S3 domes, synced over ESP-NOW." Image is the video's first frame.
+- Link: https://x.com/DuaneKing/status/2127580335202533863
+- Source: sent by Oscar in the Innovator chat, 1 Dec 2026
+- Oscar spin: "I'd turn it into a giant wall decoration, so people can basically have the Las Vegas Sphere in their living room." A spin only, not a collection decision; desk accessories stay collection one.
+- Archetype: E4. Something slow to watch (the lit electronic version; the archetype file marks a motorised or electronic version as Stretch).
+
+## Desk gadgets
+
+### @glauberxyz
+
+![glauberxyz: A square metal speaker box with a red slatted grill, on a tall steel stand with a black circular base](images/2127525418697908691.jpg)
+
+- What: A small square metal box with a red slatted circular grill, mounted on a tall steel rod with a black circular base and a white cable running down the rod. Later photos show the aluminum box, the 3D-printed grill, and the back of the mount. The author writes that it is a speaker connected to a Grok Bot account, "very helpful for announcing appointments and updates in general," made with an aluminum box, 3D-printed grills, a steel stand and base, a custom circuit board and a cheap speaker driver. Image is the first photo.
+- Link: https://x.com/glauberxyz/status/2127525418697908691
+- Source: sent by Oscar in the Innovator chat, 1 Dec 2026
+- Archetype: E2. One sound to begin or end (nearest: a sound object at hand; this one is an electronic speaker, and the archetype's Fit version is a hand-struck note with no electronics).
+
+### @varshilgandhi28
+
+![varshilgandhi28: A small desk robot with a white head, black circular eyes and a sage-green body, beside a laptop](images/2127373033681866771.jpg)
+
+- What: The author writes that a DIY Reachy Mini, built from generic parts you can buy in India and around the world, is now open source: about ₹8,800 (about $93 in the post), no custom PCBs, no kit to buy, with BOM, print files, electronics, assembly and code in a public repo. The post has no media of its own, so the image is the first frame of the quoted video: a small desk robot with a white rounded head, two black circular eyes, two thin reddish antennae and a sage-green rounded body, sitting beside a laptop. The quoted post says it uses off-the-shelf sensors and motors, and is 3D-printed and assembled.
+- Link: https://x.com/varshilgandhi28/status/2127373033681866771
+- Source: sent by Oscar in the Innovator chat, 1 Dec 2026
+- Archetype: K3. Desk companion with a face (the version that moves is Stretch; the archetype's Fit mark is for an unpowered figure).
 
 ## Displays and e-ink
 
@@ -246,19 +278,19 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 27 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 30 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
-- **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25.
+- **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25. Same direction in the @glauberxyz speaker (a custom board and a cheap speaker driver, connected to a Grok Bot account) and the DIY Reachy Mini, whose author gives the cost as about ₹8,800 (about $93 in the post) with no custom PCBs.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
 - **Ceramics and hand-made objects.** Oscar said "Man I love ceramics" on a Gab Bois post that sat in the Art objects group. That group, and a separate post of concept drawings of a hammer-like creature, were dropped on 30 Nov at Oscar's request. The preference for ceramics stands; it is no longer a pattern in the remaining posts.
-- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, the lit moon disc that cycles through lunar phases, the lit Earth sphere that moves from day to night, and the Puff flash drive that plays pixel animations behind its gem all add one small smart function to an ordinary object.
+- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, the lit moon disc that cycles through lunar phases, the lit Earth sphere that moves from day to night, the pair of ESP32-S3 Earth domes synced over ESP-NOW, the Puff flash drive that plays pixel animations behind its gem, and the @glauberxyz speaker that announces appointments all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app" appear in 4 posts and in Oscar's comments.
-- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot.
+- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot. The @varshilgandhi28 post shows a DIY Reachy Mini open-sourced from generic parts you can buy in India and around the world, with no kit to buy.
 - **Gap.** No lighting post was found in likes, bookmarks or the chat. It is a gap in the saved material, not a statement about demand.
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov and 30 Nov were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, and the @DuaneKing Earth sphere).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov, 30 Nov and 1 Dec were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, the @DuaneKing Earth sphere, the @DuaneKing two-Earth-domes post, the @glauberxyz speaker, and the @varshilgandhi28 Reachy Mini post, whose image comes from the post it quotes).
 
 
