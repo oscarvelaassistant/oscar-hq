@@ -33,3 +33,4 @@ The 19:00 proposal reads the day's entries.
 - 2026-12-01: @DuaneKing, two ESP32-S3 Earth domes synced over ESP-NOW so both sides of the Earth can be seen at once. Label: gadgets inspiration. Source: https://x.com/DuaneKing/status/2127580335202533863
 - 2026-12-01: @varshilgandhi28, a DIY Reachy Mini open-sourced from generic parts (about ₹8,800, about $93 in the post), no custom PCBs, no kit to buy. Label: gadgets inspiration. Source: https://x.com/varshilgandhi28/status/2127373033681866771
 - 2026-12-01: wall-scale lit sphere as living-room Decor. Label: Oscar spin on DuaneKing Earth domes. Source: https://x.com/DuaneKing/status/2127580335202533863
+- 2026-12-01: @fusehacks, a square touchscreen deck for Claude Code agents, one tile per agent, powered by a single ethernet cable. Label: gadgets inspiration. Source: https://x.com/fusehacks/status/2127449540668059906
