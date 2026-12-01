@@ -2,9 +2,20 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov, 30 Nov and 1 Dec 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov, 30 Nov and 1 Dec. 31 posts: 5 from likes and bookmarks, 11 found only in the chat, 15 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov, 4 on 1 Dec). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov, 30 Nov and 1 Dec. 32 posts: 5 from likes and bookmarks, 11 found only in the chat, 16 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov, 5 on 1 Dec). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 31 of 31. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 32 of 32. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+
+## Lighting
+
+### @autonomous_labs
+
+![autonomous_labs: Lamp, a 2025 prototype desk lamp beside the 2026 finished articulated lamp](images/2127765664450728393.jpg)
+
+- What: The author writes "How Lamp started, vs. how Lamp's going. From an ugly prototype to a curious robot," and links to the Lamp page on autonomous.ai. Image is the video's first frame, a split labelled 2025 and 2026: on the left, a black articulated desk lamp with an exposed ring of LEDs and visible wiring; on the right, a finished grey articulated desk lamp with a clean conical shade and a warm light, on a wooden desk. Later in the video the 2026 lamp moves. The linked page describes Lamp as an open-source desk robot.
+- Link: https://x.com/autonomous_labs/status/2127765664450728393
+- Source: sent by Oscar in the Innovator chat, 1 Dec 2026
+- Archetype: D1. Task light (nearest: a desk lamp that lights the work surface; the archetype file already marks electric task lights as Stretch, and this one is also a motorised robot).
 
 ## Desk gadgets
 
@@ -206,10 +217,6 @@ Images: 31 of 31. Each is the first photo of the post, or the first frame of its
 - Link: https://x.com/yitong/status/2116952646406041615
 - Source: DM, sent by Fionn, 2 Nov 2026
 
-## Lighting
-
-None found. Observation: nothing about lighting appears in the likes, bookmarks or chat.
-
 ## Other
 
 ### @g3p_graph
@@ -289,19 +296,19 @@ None found. Observation: nothing about lighting appears in the likes, bookmarks 
 
 ## Patterns Oscar keeps saving
 
-Observation from these 31 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 32 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25. Same direction in the @glauberxyz speaker (a custom board and a cheap speaker driver, connected to a Grok Bot account) and the DIY Reachy Mini, whose author gives the cost as about ₹8,800 (about $93 in the post) with no custom PCBs.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
 - **E-ink and calm screens.** Two posts show e-ink or paper-like screens directly: the 60 Hz e-ink simulation, and the large e-ink tablet used in a cafe to review a written plan. One earlier chat comment also links AI devices to "you e ink stuff".
 - **Ceramics and hand-made objects.** Oscar said "Man I love ceramics" on a Gab Bois post that sat in the Art objects group. That group, and a separate post of concept drawings of a hammer-like creature, were dropped on 30 Nov at Oscar's request. The preference for ceramics stands; it is no longer a pattern in the remaining posts.
-- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, the lit moon disc that cycles through lunar phases, the lit Earth sphere that moves from day to night, the pair of ESP32-S3 Earth domes synced over ESP-NOW, the Puff flash drive that plays pixel animations behind its gem, the @glauberxyz speaker that announces appointments, and the @fusehacks deck, where a tap on a tile jumps into an agent, all add one small smart function to an ordinary object.
+- **Objects with a built-in behaviour.** Oracle Shelf (a bookcase that lights up the answer), the AI-designed water gun, the printed-paper planning post, the AirPlay speaker PCB, the lit moon disc that cycles through lunar phases, the lit Earth sphere that moves from day to night, the pair of ESP32-S3 Earth domes synced over ESP-NOW, the Puff flash drive that plays pixel animations behind its gem, the @glauberxyz speaker that announces appointments, the @fusehacks deck, where a tap on a tile jumps into an agent, and Lamp, an articulated desk lamp that moves, all add one small smart function to an ordinary object.
 - **AI-assisted making.** The water gun modeled by Claude, the CNC-ready table file, the LLM with a thermal printer and "vibecoded app", and the @fusehacks agent deck (the author says "you can build yours with Claude") appear in 5 posts and in Oscar's comments.
-- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot. The @varshilgandhi28 post shows a DIY Reachy Mini open-sourced from generic parts you can buy in India and around the world, with no kit to buy.
-- **Gap.** No lighting post was found in likes, bookmarks or the chat. It is a gap in the saved material, not a statement about demand.
+- **Made for a wide market, not only for tech people.** Oscar on the Pixel case: "all of these are made for tech Brose the market of the people is wide-open"; on the hand armor: "for robots that could fit anyone". The @audrlo post shows a 3D-printed prototype grown into a production device now shipping to families across the US. The @mehul post shows the same arc: a 2017 homemade vacuum robot beside a 2026 finished robot. The @varshilgandhi28 post shows a DIY Reachy Mini open-sourced from generic parts you can buy in India and around the world, with no kit to buy. The @autonomous_labs post shows the same arc for Lamp: a 2025 prototype desk lamp beside a 2026 finished lamp the author calls a curious robot.
+- **Gap.** The original likes, bookmarks and chat had no lighting post. A lighting post was added on 1 Dec: @autonomous_labs, Lamp, an articulated desk lamp the author also calls a curious robot.
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov, 30 Nov and 1 Dec were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, the @DuaneKing Earth sphere, the @DuaneKing two-Earth-domes post, the @glauberxyz speaker, the @varshilgandhi28 Reachy Mini post, whose image comes from the post it quotes, and the @fusehacks agent deck).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov, 30 Nov and 1 Dec were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, the @DuaneKing Earth sphere, the @DuaneKing two-Earth-domes post, the @glauberxyz speaker, the @varshilgandhi28 Reachy Mini post, whose image comes from the post it quotes, the @fusehacks agent deck, and the @autonomous_labs Lamp post).
 
 
