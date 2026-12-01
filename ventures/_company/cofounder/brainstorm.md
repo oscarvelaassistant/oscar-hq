@@ -35,3 +35,4 @@ The 19:00 proposal reads the day's entries.
 - 2026-12-01: wall-scale lit sphere as living-room Decor. Label: Oscar spin on DuaneKing Earth domes. Source: https://x.com/DuaneKing/status/2127580335202533863
 - 2026-12-01: @fusehacks, a square touchscreen deck for Claude Code agents, one tile per agent, powered by a single ethernet cable. Label: gadgets inspiration. Source: https://x.com/fusehacks/status/2127449540668059906
 - 2026-12-01: @autonomous_labs, Lamp, from a 2025 prototype desk lamp to a 2026 finished articulated lamp the author calls a curious robot. Label: gadgets inspiration. Source: https://x.com/autonomous_labs/status/2127765664450728393
+- 2026-12-01: look at what kind of gadgets people thought we would have in the future. Label: gadgets idea. Source: Oscar, chat 1 Dec 17:09 Madrid. Innovator pick: log only, not run; Oscar chooses in the 2 Dec 07:00 hour unless he says go before 19:00 today.
