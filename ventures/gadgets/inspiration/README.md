@@ -2,9 +2,21 @@
 
 Built 27 Nov 2026 from Oscar's X likes and bookmarks, and from the posts shared in his X Chat. Updated 28 Nov, 30 Nov, 1 Dec and 2 Dec 2026 with posts Oscar sent after the first extraction. Read-only: nothing was posted, liked, bookmarked or sent. Internal. Sender names in the Source lines are for Oscar's reference only; the pitch deck must not name anyone.
 
-Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov, 30 Nov, 1 Dec and 2 Dec. 33 posts: 5 from likes and bookmarks, 11 found only in the chat, 17 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov, 5 on 1 Dec, 1 on 2 Dec). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
+Source list with dates and coverage limits: `/workspace/gadgets/x-gadget-posts-2026-11-27.md` (box), plus the posts Oscar sent on 27 Nov, 28 Nov, 30 Nov, 1 Dec and 2 Dec. 34 posts: 5 from likes and bookmarks, 11 found only in the chat, 18 sent by Oscar (2 on 27 Nov, 2 on 28 Nov, 7 on 30 Nov, 5 on 1 Dec, 2 on 2 Dec). Five wall and decor posts, all from likes or bookmarks, were dropped on 28 Nov at Oscar's request. On 30 Nov, at Oscar's request, the Art objects section was dropped (seven posts: a doll, a Corsican knife, ceramic pieces, a sea statue, and three bronze sculptures) along with one Other post of concept drawings of a hammer-like creature. A hand-armor prototype that had been filed under Art objects was kept and moved to Other. Dates are 2026, Europe/Madrid, the date the post was created (likes, bookmarks) or shared (chat or Innovator chat). Oscar's comments are quoted as written, typos included.
 
-Images: 33 of 33. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+Images: 34 of 34. Each is the first photo of the post, or the first frame of its video, resized to 900 px on the long side. All images belong to their authors; they are here as private reference, not for publication.
+
+## Other
+
+### @theojaffee
+
+![theojaffee: Meta Muse Charm, a small rounded-square wearable with a yellow face screen and a camera, held on a lanyard](images/2127833073366794691.jpg)
+
+- What: The post itself is a take, not a product photo. The author argues that the best path for people to spend less time on their phones is to put core phone tasks (email, texts, news, ride-hailing, translation, shopping) behind an AI assistant on a smaller device without a giant screen; the author says this should already be doable with a cellular-enabled Apple Watch and AirPods, except that Siri is "basically unusable" for those tasks, and hopes Apple can "figure out this agent stuff in 2027." The post has no media of its own, so the image is the first photo of the quoted review of Meta's Muse Charm (listed at $299 in that post): a small glossy dark rounded-square wearable held in a hand on a braided lanyard, with a circular camera in the face and a yellow screen showing a simple face, a timer at 00 min 00 sec, a "READY" label and an orange "Start" button. Later photos in the quoted post show it on a wrist beside a watch, in a palm, and the back of the charm on a table.
+- Link: https://x.com/theojaffee/status/2127833073366794691
+- Source: sent by Oscar in the Innovator chat, 2 Dec 2026
+- Direction: Does not fit Oscar's 1 Dec direction: it is a current glossy screen wearable, not a retro-look futurist object or a 1960s/70s form redone with a modern aesthetic. Not a collection decision.
+- Archetype: B2. Phone exile (loose: the author's take is about spending less time on a phone; the object is a wearable AI charm, not a desk tray, and the archetype's Fit version is an unpowered phone tray).
 
 ## Desk gadgets
 
@@ -308,7 +320,7 @@ Images: 33 of 33. Each is the first photo of the post, or the first frame of its
 
 ## Patterns Oscar keeps saving
 
-Observation from these 33 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
+Observation from these 34 posts, not a measurement and not a forecast. Each pattern lists the posts it rests on.
 
 - **Cheap hardware plus an app.** Oscar's own words on the Oracle Shelf: "buy some cheapass hardware from china and add a vibecoded app, ppl will buy uit". Same direction in the drone under 20 euros, the open-source robot arm, the AirPlay PCB for an IKEA speaker, the thermal-printer-plus-LLM post ("gadjet #45"), the ESP32-S31 modular AMOLED board sold on AliExpress and made in Mainland China, and The Scout, a magnetic Wi-Fi camera listed at $25. Same direction in the @glauberxyz speaker (a custom board and a cheap speaker driver, connected to a Grok Bot account) and the DIY Reachy Mini, whose author gives the cost as about ₹8,800 (about $93 in the post) with no custom PCBs.
 - **Transparent and retrofuturistic objects.** The Y2K see-through Sony device (like and bookmark), the transparent-resin water gun, the TUNE X3 headphones (Oscar: "like unironically bro"), the open-frame Pixel PC case, and the JBL Quantum 520 headphones with translucent earcup shells all show internals or vintage studio-equipment looks.
@@ -321,6 +333,6 @@ Observation from these 33 posts, not a measurement and not a forecast. Each patt
 
 ## How the images were fetched
 
-Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov, 30 Nov, 1 Dec and 2 Dec were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, the @DuaneKing Earth sphere, the @DuaneKing two-Earth-domes post, the @glauberxyz speaker, the @varshilgandhi28 Reachy Mini post, whose image comes from the post it quotes, the @fusehacks agent deck, the @autonomous_labs Lamp post, and the @thibault_mthh AQI sensor, first photo).
+Post media came from X's public read tools (get_posts_by_ids with media fields), then downloaded from pbs.twimg.com. No image was skipped; the water-gun post had no media of its own, so its image comes from the post it quotes. The posts added on 28 Nov, 30 Nov, 1 Dec and 2 Dec were fetched the same way (first photo, or the video preview for the ESP32 board, The Scout, the @audrlo production-robot post, the @mehul 2017-versus-2026 robot post, the @JadenCoyer desk cube, the @kenw_2 stacked display, the @DuaneKing moon disc, the @harry__isaac flash drive, whose image comes from the post it quotes, the @DuaneKing Earth sphere, the @DuaneKing two-Earth-domes post, the @glauberxyz speaker, the @varshilgandhi28 Reachy Mini post, whose image comes from the post it quotes, the @fusehacks agent deck, the @autonomous_labs Lamp post, the @thibault_mthh AQI sensor, first photo, and the @theojaffee take, whose image comes from the post it quotes).
 
 
