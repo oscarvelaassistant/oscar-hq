@@ -70,7 +70,6 @@ He picks the focus.
 - My read, labelled as mine: French policing now pairs drones with water cannon at a routine weekend event. A watch, not a pitch.
 
 ## Flags
-- Palette: 3 Dec call set orange as first body colour; my 6 Dec 19:16 note said oxblood and petrol are the locked signature colours. One of these is wrong. Oscar to confirm.
 - Catalogue v0.1 is called "Claude's" in my briefs, but HQ says no such file exists (HQ report 4 Dec morning).
 - roadmap.md still says Pocket Factory sole focus.
 - HQ midday: reported blocked 28 Nov to 5 Dec, but ran and pushed on 6 Dec. Check whether the fix landed.
