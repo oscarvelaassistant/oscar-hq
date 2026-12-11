@@ -1,69 +1,69 @@
-# Innovator morning brief, Thursday 10 December 2026
+# Innovator morning brief, Friday 11 December 2026
 
-Written about 05:45 Madrid. Times Europe/Madrid. Covers Wed 9 Dec brief (commit 7eb0780) to now.
+Written about 05:40 Madrid. Times Europe/Madrid. Covers the Thu 10 Dec brief (commit 7892127) to now.
 
 ## Where we are
-Gadgets is still the lead. Today, Thu 10 Dec, is your own date for style and ideas ready (3 Dec). There is still no catalogue v0.1 file to style against. Wednesday brought four saves, no line on Wednesday's three decisions. Nothing spent.
+Gadgets is still the lead. Quiet Thursday: no saves, no line on Thursday's three decisions, so the reversible defaults stand. The style and ideas date (Thu 10 Dec) passed with no catalogue file to style. Nothing spent.
 
 ## Open questions
-- Style date: today. Keep it, or re-date it? No catalogue file exists (HQ report 9 Dec midday).
-- ARESA outside-work clause: due Fri 4 Dec, your date (decisions.md, 26 Nov). Unread, sixth day overdue.
-- Desktop assistant: one catalogue entry or just inspiration? Open since 7 Dec.
-- Marketing coffee: you said Cristina is ghosting you (chat 9 Dec). Default: no chase until Mon 14 Dec.
-- PersonalPress interviews: 3 to 5 each were due about today (Echo note 30 Nov). No status in the repo.
+- Catalogue v0.1: still no file, open since 4 Dec. Queue Claude today?
+- ARESA outside-work clause: due Fri 4 Dec (decisions.md, 26 Nov). Unread, seventh day overdue.
+- Style and ideas: Thursday's default moved nothing. New date, or tie it to catalogue v0.1?
+- E-ink keychain: revisit due today (evening proposal 4 Dec). Catalogue entry or stay parked?
+- Marketing coffee: three questions due today, but Cristina silent since 5 Dec. Default: no chase until Mon 14 Dec.
 
 ## Roadmap progress
-roadmap.md still says Pocket Factory sole focus (13 Nov). Real path: catalogue of 15, style and ideas, a maker prototypes each, pre-orders, then the angel. Nothing moved on the path Wednesday. The rewrite still waits on you.
+roadmap.md still says Pocket Factory sole focus (13 Nov). Real path: catalogue, style and ideas, a maker prototypes each, pre-orders, then the angel. Nothing moved Thursday. The rewrite still waits on you.
 
 ## Done since yesterday's brief
-- Wed 9 Dec: four saves in brainstorm.md, all parked: robotics repos thread (@0xMovez), 7 anti AI slop UI skills, local business playbook with Firecrawl search (@rahulsingh_ca) (commits 6ab0327, 7b4a7e5, 92c95cc).
-- Wed 9 Dec 12:06: HQ midday run, nothing new, no queue file (commit 86426a2).
-- Wed 9 Dec 19:25: evening proposal: use today's hour for catalogue and the ARESA clause, not the UI skills.
-- Wednesday's three decisions (catalogue v0.1, ARESA clause, desktop assistant): no line from you, so the reversible defaults stand.
+- Thu 10 Dec 11:06: HQ midday run, nothing new; morning and evening runs still missing (commit 79e3a16).
+- Thu 10 Dec: no new brainstorm entries, so no evening proposal.
+- Thursday's three decisions (ARESA clause, style date, desktop assistant): no line from you. Defaults stand: no angel terms talk until the clause is read; the style date slipped; the desktop assistant stays on the board.
 
 ## Threads in play
 | Thread | State | Next | Source |
 |---|---|---|---|
-| Gadgets catalogue | No v0.1 file | Queue Claude | HQ report 9 Dec |
-| Style and ideas | Due today | Keep or re-date | your words 3 Dec |
+| Gadgets catalogue | No v0.1 file | Queue Claude, 5 min | HQ report 9 Dec |
+| Style and ideas | Date passed 10 Dec | Re-date | your words 3 Dec |
 | ARESA clause | Unread, overdue since 4 Dec | 15 min | decisions.md 26 Nov |
-| Desktop assistant | Posts 44, 46, ClawPal | In or out of catalogue | chat 7 Dec |
+| Desktop assistant | On the board | In or out of catalogue | chat 7 Dec |
+| E-ink keychain | Revisit today | Entry or parked | evening proposal 4 Dec |
 | Bag clip | Default: second form of the orange pet | Override if you disagree | brief 7 Dec |
 | Marketing coffee | Cristina silent since 5 Dec | No chase until Mon 14 Dec | chat 9 Dec |
 | Startup credits | Ten questions open | Your answers | chat 5 Dec |
-| Palette run | On hold, day twelve | Close or go | HQ report 4 Dec |
-| Angel | Back in about two weeks | Floor default by Mon 14 Dec | HUB note 2 Dec |
+| Palette run | On hold, day thirteen | Close or go | HQ report 4 Dec |
+| Angel | Back in about two weeks | Floor default Mon 14 Dec | HUB note 2 Dec |
 | Tools pile | Free Social API, robotics repos, UI skills, Firecrawl | Parked to a prototype | chat 8 and 9 Dec |
-| E-ink keychain | Parked | Fri 11 Dec | evening proposal 4 Dec |
 | EMG wristband, screenless device | Parked | Mon 14 Dec | evening proposals 2 and 3 Dec |
 | ZecTrix Note | Parked | Mon 11 Jan | evening proposal 3 Dec |
 | CoreP4X electronics | Parked | After objects are stable | evening proposal 5 Dec |
-| PersonalPress | Interviews due about today | Status unknown | Echo note 30 Nov |
+| PersonalPress | Interviews were due about 10 Dec | Status unknown | Echo note 30 Nov |
 | R-T-SAN, roles, Antler, EV, Powerhouse, sensor | Parked | Mon 14 Dec | brief 7 Dec |
 | Crowd control | Parked since 13 Nov | Market watch below | decisions.md 13 Nov |
 
 ## Tasks and due dates
-- DUE TODAY, Thu 10 Dec: style and ideas ready. PersonalPress interviews. HQ runs 08:00, 12:00, 21:00 (only midday is running).
-- Fri 11 Dec: three questions for the marketing coffee; e-ink keychain revisit.
+- DUE TODAY, Fri 11 Dec: three questions for the marketing coffee; e-ink keychain revisit. HQ runs 08:00, 12:00, 21:00 (only midday is running).
 - Mon 14 Dec: angel money floor default (introductions only); Cristina nudge or drop; wristband and screenless device; R-T-SAN and the other parked revisits.
-- OVERDUE: ARESA clause (4 Dec), catalogue v0.1 line (4 Dec), palette run go or hold (30 Nov), Antler video check (30 Nov), Emergent Ventures (29 Nov).
+- OVERDUE: ARESA clause (4 Dec), catalogue v0.1 (4 Dec), style and ideas (10 Dec), PersonalPress interviews (about 10 Dec), palette run go or hold (30 Nov), Antler video check (30 Nov), Emergent Ventures (29 Nov).
 
 ## Decisions for today
-1. ARESA clause, six days overdue: read it today? Pick: yes, 15 min in the morning hour. Every money step after the catalogue asks who owns what you build, and the angel floor is Monday. Default: no terms talk with the angel and no credits forms until read. Reversible.
-2. Style date, due today: re-date it? Pick: move it to Mon 14 Dec and queue Claude for catalogue v0.1 today, 5 min. Styling with no list to style is theatre. Default: the date slips silently and stays on the overdue line. Reversible.
-3. Desktop assistant: one catalogue entry? Pick: yes, unconfirmed: a moving head that shows what your AI is doing. 10 min. Default: stays on the board. Reversible.
+1. Catalogue v0.1: queue Claude today? Pick: yes, 5 min in the morning hour. Every gadgets step, style included, waits on this list, and the angel floor is Monday. Default: nothing queued, the overdue line grows. Reversible.
+2. ARESA clause: read it before Monday? Pick: yes, 15 min, before the Mon 14 Dec angel floor. Default: no terms talk with the angel and no credits forms until read. Reversible.
+3. E-ink keychain, revisit due today: catalogue entry? Pick: yes, as one line in catalogue v0.1, no separate work. Default: stays parked to Mon 14 Dec. Reversible.
 
-He picks the focus. Yesterday's top item was the catalogue; today's is the ARESA clause. Pattern, with dates: four tools saved on 8 and 9 Dec, all for a business that does not exist yet, while the ARESA clause (since 26 Nov) and the catalogue (since 4 Dec) wait. Collecting is not building.
+He picks the focus. Yesterday's top item was the ARESA clause; today's is the catalogue. Pattern, with dates: the catalogue has topped or sat on the overdue line since 4 Dec, seven days, with no file. If it does not move today, it is the thread to kill or commit to on Monday.
 
 ## Market watch: riot and crowd control
-A kit week in France, for once.
-- France, kit: the national police suspended the 40 mm stun cartridge (CART40-ASSD, EF-SON) for all operational use "until further notice", by a telegram from DGPN Louis Laugier dated Fri 27 Nov. The ministry gives no reason; injuries it is suspected of match those of models still allowed (Le Monde, 5 Dec, https://www.lemonde.fr/societe/article/2026/12/05/la-mysterieuse-suspension-d-un-modele-de-grenade-assourdissante-par-le-ministere-de-l-interieur_6818498_3224.html). Only that one grenade is suspended; tear gas and LBD remain in use (Politis, Dec 2026, https://www.politis.fr/articles/2026/12/une-seule-grenade-assourdissante-suspendue/).
-- Vannes, Sat 5 Dec: water cannon, tear gas and a charge at protesters against the "Canon français" banquet. The prefecture listed six mobile units, two water cannon vehicles, a canine unit, two armoured gendarmerie vehicles, two boats and drones (Anadolu, 5 Dec, https://aa.com.tr/en/europe/police-use-water-cannon-tear-gas-against-demonstrators-at-french-banquet-in-vannes/4148871).
-- Angers, Sat 5 Dec: an undeclared cost-of-living march ended in clashes with CRS at the Christmas market (Ouest-France live, 5 Dec). Montpellier and Dijon restricted rallies and banned protective gear and fireworks the same day (Midi Libre and Dijon Actualites, 4 Dec).
-- My read, labelled as mine: a CRS tool pulled with no named replacement is the kind of gap the parked crowd-control idea was about. Not a reason to unpark it today. Worth one line at the Mon 14 Dec revisit.
+Quiet day, so the space goes to the market.
+- France, correction on the stun grenade: the suspension did not start on 27 Nov. Interior minister Laurent Nuñez suspended ASSD stun grenades at protests on 6 Oct, during the lycée blockades, after a 15-year-old protester lost a hand in Lens. The 27 Nov DGPN telegram extended it "until further notice" to all operational situations (franceinfo, 27 Nov, https://www.franceinfo.fr/faits-divers/police/la-suspension-de-l-usage-des-grenades-assourdissantes-prolongee-et-etendue-a-toutes-les-manifestations_8302995.html).
+- France, the police side: Benjamin Camboulives of the Alternative Police FASMI union (Unsa) called it "affligeant" and said without intermediate means there are only "two options": fire into the crowd, or watch and do nothing (same franceinfo piece).
+- France, the rules: grenades and LBD only when absolutely necessary and proportionate; tear gas and stun grenades after two unheeded warnings; LBD only against violence on officers or to hold ground (franceinfo explainer, 8 Oct, https://www.franceinfo.fr/societe/education/blocage-des-lycees/gaz-lacrymogene-grenades-lbd-dans-quel-cadre-les-armes-intermediaires-sont-elles-utilisees-pour-le-maintien-de-l-ordre-par-les-policiers-et-gendarmes_8224891.html).
+- UK, money: the Home Office tender P19606 seeks a four-year, two-lot less-lethal framework for policing: Lot 1 small calibre impact launchers, Lot 2 kinetic impact projectiles, two contracts per lot. Published 25 Nov; stage 1 bids close 29 Dec 2026; award expected by 25 Oct 2027 (Find a Tender, https://www.find-tender.service.gov.uk/Notice/111398-2026). Total value reported as GBP 120 million (WIRED, https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/).
+- My read, labelled as mine: a union saying "no middle option" is the exact gap the parked idea aimed at. Still not a reason to unpark it today. One line at the Mon 14 Dec revisit.
 
 ## Flags
-- Yesterday's brief said "no new French riot-control item"; the EF-SON suspension was reported by Le Monde on 5 Dec. My miss, corrected above.
-- Style and ideas due today, but the catalogue it depends on does not exist (HQ report 9 Dec).
-- HQ morning and evening runs missing since 5 Dec, fifth day (HQ report 9 Dec midday, commit 86426a2).
+- Conflicting fact: yesterday's brief said the ministry gave no reason for the stun grenade suspension (Le Monde, 5 Dec). franceinfo (27 Nov) ties the original 6 Oct suspension to the Lens injury. Corrected above.
+- Style and ideas date passed 10 Dec with no catalogue file; Thursday's default let it slip with no new date.
+- HQ morning and evening runs missing since 5 Dec, sixth day (HQ report 10 Dec midday, commit 79e3a16).
 - roadmap.md still says Pocket Factory sole focus; the working path is the gadgets catalogue.
+- HUB notes could not be read this run (the HUB script returned "Unknown tool").
