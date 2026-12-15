@@ -28,7 +28,7 @@ roadmap.md still says Pocket Factory sole focus (13 Nov). Real path: catalogue, 
 | ARESA clause | Unread, overdue since 4 Dec | 15 min, checklist in angel-coffee-prep.md | decisions.md 26 Nov |
 | pstack skills | Logged | Parked until v0.2 locked | brainstorm 14 Dec |
 | Style and ideas | No date since 10 Dec | Tie to catalogue | your words 3 Dec |
-| E-ink keychain | Default: a catalogue line | Check it is in v0.2 | brainstorm 12 Dec |
+| E-ink keychain | Parked until catalogue v0.2 is locked (12 Dec) | Add as the first v0.3 entry once v0.2 is locked | brainstorm 12 Dec |
 | Gadget renders | Midjourney V9 to try | After v0.2 lock | brainstorm 11 Dec |
 | Design skills | Installed, recorded | Use on next deck | HQ report 13 Dec |
 | Desktop assistant | On the board | In or out of catalogue | chat 7 Dec |
@@ -49,7 +49,7 @@ roadmap.md still says Pocket Factory sole focus (13 Nov). Real path: catalogue, 
 ## Decisions for today
 1. Lock catalogue v0.2? Pick: yes, 10 min at 07:00. Answer who pays for the relay and live talk, and keep or rename Cameo and Dawn. A locked catalogue is what the angel, the renders and Cristina all wait on. Default: v0.2 stays Claude's unconfirmed proposal and nothing is built on it. Reversible.
 2. Angel introductions: ask now or wait? Pick: wait until v0.2 is locked and the clause has one line, then ask for two hardware builders. Default: no introduction requested. Reversible.
-3. pstack: try it this week? Pick: no, park it to Mon 21 Dec. Tooling does not move the catalogue. Default: parked to Mon 21 Dec. Reversible.
+3. pstack: try it this week? Pick: no, park it to Fri 18 Dec. Tooling does not move the catalogue. Default: parked to Fri 18 Dec. Reversible.
 
 He picks the focus. Yesterday's top item was the angel introductions; today's is the catalogue. Pattern, with dates: the catalogue has been "the next step" since 26 Nov (decision of 26 Nov, briefs of 4, 11 and 14 Dec). It was never missing. The two open calls were.
 
