@@ -3,7 +3,7 @@
 Written about 05:40 Madrid. Times Europe/Madrid. Covers the Tue 15 Dec brief (commit cf21517) to now.
 
 ## Where we are
-Gadgets is still the lead. Quiet Tuesday: no line from you in this chat, no brainstorm items, no evening proposal (nothing came in). Yesterday's defaults stand: catalogue v0.2 stays Claude's unconfirmed proposal, no angel introduction, pstack parked to Fri 18 Dec. Nothing spent. Your hour may be short today.
+Gadgets is still the lead. Quiet Tuesday: no line from you in this chat, no brainstorm items, no evening proposal (nothing came in). Yesterday's defaults stand: catalogue v0.2 stays Claude's unconfirmed proposal, no angel introduction, pstack parked to Fri 18 Dec. Nothing spent.
 
 ## Open questions
 - ARESA outside-work clause: due Fri 4 Dec, unread, twelfth day overdue. It gates the angel.
