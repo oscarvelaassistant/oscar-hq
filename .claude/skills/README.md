@@ -15,6 +15,7 @@ Added 13 Dec 2026, copied unmodified (upstream LICENSE files added beside them, 
 |---|---|---|---|
 | impeccable | https://github.com/pbakaus/impeccable, .claude/skills/impeccable (the Claude Code build; version 4.13.8) | 6a5c946804d4429fbc04662917b5f1d1cd276be9 | Apache 2.0 (LICENSE; NOTICE.md for third-party notices) |
 | emil-design-eng | https://github.com/emilkowalski/skills, skills/emil-design-eng | 8191efe18fc813cc77854c0b7dc10960d18130fa | MIT (LICENSE) |
+| find-references | https://github.com/ibelick/skills, skills/find-references (added 21 Dec 2026; needs Node 18+ and Chrome) | 62ac2c76e189f040b8088e45be3ff4508b04f1b1 | MIT (LICENSE) |
 
 Impeccable's manual copy leaves out its design hook (.claude/settings.json) and its subagents
 (.claude/agents/); the skill runs without them and uses reference/degraded/ for the agent roles.
