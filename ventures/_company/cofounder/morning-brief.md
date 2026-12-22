@@ -24,7 +24,7 @@ Real path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders,
 
 ## Threads in play
 | Thread | State | Next | Source |
-|---|---|---|---|
+|:-|:-|:-|:-|
 | Catalogue v0.2 | In vault, unconfirmed | Two calls, 10 min | vault, Catalogue folder |
 | ARESA exit | Last day today | Written IP/non-compete check with Jèssica | exit email 17 Dec |
 | Roadmap rewrite | 13 Nov Pocket Factory file | 15 min post-ARESA rewrite | roadmap.md |
