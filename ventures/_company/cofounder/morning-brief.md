@@ -1,6 +1,6 @@
 # Innovator morning brief, Thursday 24 December 2026
 
-Written about 05:50 Madrid. Times Europe/Madrid. Covers the Wed 23 Dec brief (commit ac31022) to now. Christmas Eve.
+Written about 05:40 Madrid. Times Europe/Madrid. Covers the Wed 23 Dec brief (commit ac31022) to now. Christmas Eve.
 
 ## Where we are
 ARESA ended Tue 22 Dec. Yesterday was the admin day (autónomo, health insurance) and the trip to France. Mon 28 Dec is the AI coaching day with Eloy in Les Angles.
