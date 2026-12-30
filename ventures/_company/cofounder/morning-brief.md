@@ -1,74 +1,75 @@
-# Innovator morning brief, Tuesday 29 December 2026
+# Innovator morning brief, Wednesday 30 December 2026
 
-Written about 05:30 Madrid. Times Europe/Madrid. Covers the Mon 28 Dec brief (commit dca9eb4) to now. Today is the day the roadmap rewrite was held to.
+Written about 05:30 Madrid. Times Europe/Madrid. Covers the Tue 29 Dec brief (commit 799c75b) to now.
 
 ## Where we are
-ARESA ended Tue 22 Dec. Yesterday was the AI coaching day with Eloy in Les Angles; nothing from it reached the repo or HUB.
-
-Gadgets still leads. No reply to the brief since 14 Dec, so defaults stand. Nothing spent.
+ARESA ended Tue 22 Dec. Gadgets still leads. No reply to yesterday's brief, so its defaults stand: the roadmap rewrite is held to Mon 4 Jan. Nothing spent.
 
 ## Open questions
-- What is the post-ARESA plan? roadmap.md still says Pocket Factory sole focus (13 Nov).
-- What came out of Eloy's AI day on 28 Dec? Nothing recorded.
+- What is the post-ARESA plan? roadmap.md still says Pocket Factory sole focus (13 Nov). Rewrite held to Mon 4 Jan.
+- What came out of Eloy's AI day on 28 Dec? Still nothing recorded.
 - Catalogue v0.2: who pays for relay and live talk? Do Cameo and Dawn keep their names?
-- ARESA exit IP and non-compete: nothing in writing found as of the 24 Dec inbox check. No new mail checked this morning.
-- Startup credits: ten questions still open since 5 Dec.
-- Market-sizing AI side project: continue, or keep it archived? Not said yet.
+- ARESA exit IP and non-compete: still nothing in writing that I have found.
+- Startup credits: ten questions open since 5 Dec.
+- Market-sizing AI side project: continue, or keep it archived? Not said.
 
 ## Roadmap progress
-Real path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders, then the angel. No step moved since yesterday. The written roadmap is still the old Pocket Factory one; today is its rewrite day.
+Real path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders, then the angel. No step moved since yesterday. The written roadmap is still the old Pocket Factory one.
 
 ## Done since yesterday's brief
-- Mon 28 Dec 05:36: morning brief published (commit dca9eb4). No reply.
-- Mon 28 Dec midday: HQ run found nothing new (commit 198fced).
-- Mon 28 Dec 23:01: brainstorm.md logged @Nowak1990P's Logitech MX Creative Keypad showing live AI agent status, progress and Claude usage limits on its LCD keys (commit 20a0261).
-- Repo: no other changes since dca9eb4. No new cofounder HUB note since 26 Dec.
+- Tue 29 Dec 05:31: morning brief published (commit 799c75b). No reply; defaults applied at 19:00.
+- Tue 29 Dec 11:35: brainstorm.md logged @HowToPrompt__'s post on a Toyota Central R&D Labs paper (arXiv 2612.11008): an extroverted, antagonistic, conscientious, stable, open second agent scored best on a word-distance creativity test. Caveat logged: the "80%" figure is not in the abstract (commit ee778f8).
+- Tue 29 Dec midday: HQ run found nothing new (commit be3d67f).
+- Tue 29 Dec 19:00: nothing sent for the day's proposal.
+- Repo: no other changes since 799c75b.
 
 ## Threads in play
 | Thread | State | Next | Source |
 |:-|:-|:-|:-|
-| Roadmap rewrite | 13 Nov Pocket Factory file | 15 min today | roadmap.md |
 | Catalogue v0.2 | In vault, unconfirmed | Two calls, 10 min | vault, Catalogue folder |
-| ARESA exit | Done 22 Dec; IP/non-compete unverified | Written confirmation, you send | exit email 17 Dec; inbox check 24 Dec |
-| Eloy AI day | Happened 28 Dec, no notes | Your two lines | brief 28 Dec |
+| Roadmap rewrite | 13 Nov Pocket Factory file | Held to Mon 4 Jan | roadmap.md; brief 29 Dec |
+| ARESA exit | Done 22 Dec; IP/non-compete unverified | Written confirmation, you send | exit email 17 Dec |
+| Eloy AI day | 28 Dec, no notes | Your two lines | brief 28 Dec |
+| Admin | Adeslas quote expires tomorrow | Your call by Thu 31 Dec | your plan 20 Dec |
 | Startup credits | Ten questions open | Your answers | chat 5 Dec |
-| Admin | Autónomo, insurance status unknown to me | Adeslas by 31 Dec | your plan 20 Dec |
 | Angel introductions | Unpicked | After v0.2 and exit check | Claude answer 11 Dec |
-| Agent status gadgets | MX Keypad joins fusehacks deck and agent traffic light | Fold into v0.3 list | brainstorm 1, 7, 28 Dec |
+| Agent tooling | Persona-pair creativity paper joins the HQ setup notes | Try or log only | brainstorm 29 Dec |
+| Agent status gadgets | MX Keypad, fusehacks deck, traffic light | v0.3 list | brainstorm 1, 7, 28 Dec |
 | Design tooling | find-references, Unslop, Impeccable | Use on renders | brainstorm 17 and 21 Dec |
-| Gadget renders, e-ink keychain | Midjourney V9 to try; keychain held for v0.3 | After v0.2 lock | brainstorm 11 and 12 Dec |
+| Renders, e-ink keychain | Midjourney V9 to try; keychain held | After v0.2 lock | brainstorm 11 and 12 Dec |
 | Marketing coffee | Cristina, no chase | When v0.2 locked | brief 14 Dec |
-| Market-sizing AI side project | Continue or archived not said | Your call | brainstorm 26 Dec |
-| Sculta 3D engine | To download, not installed | Install when you say | brainstorm 27 Dec |
+| Market-sizing AI, Sculta 3D | Unsaid / not installed | Your call | brainstorm 26 and 27 Dec |
 | PersonalPress, Trading bot with Paul | No activity | Status unknown | workstream notes |
 | pstack, EMG wristband, screenless device, R-T-SAN, roles, Powerhouse, sensor, crowd control, ZecTrix Note | Parked | Mon 11 Jan | defaults 14 and 18 Dec |
 
 ## Tasks and due dates
-- Due today (Tue 29 Dec): roadmap rewrite, 15 min. UK Home Office less-lethal framework bids close 23:59 UK, which is 00:59 Madrid Wed 30 Dec (watch only).
-- Thu 31 Dec: Adeslas quote expires.
+- Due today (Wed 30 Dec): nothing hard-dated. UK Home Office less-lethal framework bids closed 00:59 Madrid today (watch only).
+- Thu 31 Dec: Adeslas quote expires. New Year's Eve public-order deployment in France (watch only).
 - Fri 1 Jan: Belgium less-lethal pilot starts (watch only).
+- Sat 2 Jan: Paris "uprising" call after the 26 Dec arrests (watch only).
+- Mon 4 Jan: roadmap rewrite (held).
 - Mon 11 Jan: parked revisits.
 - OVERDUE: catalogue v0.2 calls (15 Dec), style and ideas (10 Dec), PersonalPress interviews (about 10 Dec), palette run and Antler video (30 Nov), Emergent Ventures (29 Nov).
 
 ## Decisions for today (you pick the focus)
-1. Rewrite roadmap.md for post-ARESA life? Pick: yes, 15 min in the 07:00 hour. I draft it from the real gadgets path above plus your two lines on Eloy's day; you approve. Default if no answer by 19:00: I hold it to Mon 4 Jan and roadmap.md stays as is. Reversible.
-2. Ask ARESA (Jèssica) for written IP and non-compete confirmation? Pick: yes, one short request before Thu 31 Dec, you send it yourself; Innovator never messages anyone. Default: stays unverified. Reversible.
-3. The MX Keypad agent-status post: product idea or just inspiration? Pick: inspiration only, add it to the v0.3 list beside the fusehacks deck and the agent traffic light; v0.2 lock comes first. Default: logged only. Reversible.
+1. Lock catalogue v0.2 today? Pick: yes, 10 min in the 07:00 hour: two calls, who pays for relay and live talk, and whether Cameo and Dawn keep their names. It is the gate for renders, the maker, the coffee with Cristina and the angel. Default if no answer by 19:00: v0.2 stays a draft and moves to Mon 4 Jan beside the roadmap. Reversible.
+2. Adeslas quote expires tomorrow: take it or let it lapse? Pick: decide today, 5 min, because a lapsed quote means asking again; I have no view on the price and no figure for it. Default: it lapses, and you can ask for a new quote. Reversible.
+3. The persona-pair creativity paper: test it in HQ or log only? Pick: log only. The task is a word-distance test, not real ideation, and the headline figure is not in the abstract. Default: logged only. Reversible.
 
-Also open, not in today's three: catalogue v0.2 lock (two calls, 10 min).
+Pattern I see (with dates): the catalogue v0.2 calls have been overdue since 15 Dec, fifteen days, and every brief since has offered them as a side item. Today they are the top.
 
-Top item rotated: yesterday's top was the ARESA exit IP and non-compete check. Today's is the roadmap rewrite.
+Top item rotated: yesterday's top was the roadmap rewrite. Today's is catalogue v0.2.
 
 ## The street (France first)
-- France, New Year's Eve: a territorial intelligence note expects urban violence in several cities. CRS 8, the riot unit specialised in urban violence, will be deployed, with reinforcements in Strasbourg and a curfew there for under-16s from 21:30 on 31 Dec to 06:00 on 1 Jan. Alpes-Maritimes (Nice, Cannes) is banning firework mortars that night; Haute-Garonne has banned transport, sale and use of pyrotechnics from 23 Dec to 3 Jan. Authorities fear unauthorised marches in city centres, notably Paris and Marseille. Europe 1 says 90,000 police and gendarmes were deployed last year and expects a similar figure; no 2026 figure is published. Source: Europe 1, 28 Dec 2026 (https://www.europe1.fr/police-justice/violences-urbaines-couvre-feu-corteges-les-autorites-mobilisees-pour-eviter-les-debordements-la-nuit-de-la-saint-sylvestre-1264336).
-- France, Paris: activists are calling for a new uprising on 2 Jan, after 28 arrests on 26 Dec. Source: Le Figaro, 27 Dec 2026 (https://www.lefigaro.fr/actualite-france/violence-sociale-alerte-aux-manifestations-sauvages-dans-paris-la-prefecture-de-police-sur-le-qui-vive-20261227).
-- Belgium, less-lethal: the public-order pilot starts at midnight on 1 Jan for at least 18 months, with the federal police and the Antwerp, Brussels-Capital/Ixelles, Saint-Nicolas and Sylle et Dendre zones. Source: La Libre (Belga), 27 Dec 2026 (https://www.lalibre.be/dernieres-depeches/2026/12/27/nouveau-le-1er-janvier-debut-dun-projet-pilote-sur-lusage-des-armes-dites-a-letalite-reduite-par-la-police-52EWKPMTVVGXZGLBG3S35G2TSA/).
-- My read (opinion): New Year's Eve is the next real stress test for French public-order kit, and 2 Jan may follow it in Paris. Worth a look at the outcome when the crowd-control thread comes back on 11 Jan, not before.
+- France, Paris on 31 Dec: access to the Champs-Élysées will be filtered from 16:00 through 14 entry points, with pat-downs and possible bag searches; several thousand police, gendarmes and military personnel will be mobilised in Paris. Interior minister Laurent Nuñez cited a particularly high current terrorist threat. I found no fresh national deployment figure for 2026. Source: France 3 Paris Île-de-France, 29 Dec 2026 (https://france3-regions.franceinfo.fr/paris-ile-de-france/nouvel-an-2027-a-paris-feu-d-artifice-stations-de-metro-fermees-et-perimetres-de-securite-tout-ce-qu-il-faut-savoir-sur-le-reveillon-des-champs-elysees-3472790.html).
+- France, Côte-d'Or and Paris protests: the Côte-d'Or prefecture announced an all-night deployment of national and municipal police, gendarmes and Sentinelle soldiers on 31 Dec, and a ban on buying or selling F2 and F3 fireworks. Source: Le Bien Public, 29 Dec 2026 (https://www.bienpublic.com/faits-divers-justice/2026/12/29/nuit-de-la-saint-sylvestre-la-prefecture-renforce-fortement-la-presence-des-forces-de-l-ordre). No significant new reporting found on the Paris 2 Jan call, and no new French LBD or grenade procurement in the last 48 hours.
+- Belgium, less-lethal, update: the police weapons commission found that Antwerp's file for the pepperball pilot did not yet meet all conditions, so the weapons will not be used on New Year's Eve. Antwerp was the only zone that had agreed so far. The file can be resubmitted once complete, and the minister is keeping the pilot, originally due to start 1 Jan. Source: La Libre (Belga), 29 Dec 2026 (https://lalibre.be/dernieres-depeches/2026/12/29/pas-darmes-a-letalite-reduite-la-nuit-du-nouvel-an-KR4Q4WTX6RBALAF5ZG35Z6KODU/). Unions withdrew their strike notice for New Year week. Source: RTBF, 29 Dec 2026 (https://www.rtbf.be/article/utilisation-d-armes-a-letalite-reduite-l-autorisation-a-ete-retiree-le-preavis-de-greve-est-leve-11835677).
+- UK, less-lethal: GovMarket now marks submissions for the Home Office framework as closed on 29 Dec. The original notice set the deadline at 29 Dec 23:59 UK time (30 Dec 00:59 Madrid). Sources: GovMarket, checked 30 Dec 2026 (https://govmarket.uk/tender/home-office-framework-for-less-lethal-weapons-systems-scils-kips-for-uk-policing); Find a Tender, 25 Nov 2026 (https://www.find-tender.service.gov.uk/Notice/111398-2026). I found no bidder names or award, and nothing resolving the March versus November 2027 date conflict.
+My read (opinion): Belgium shows that supplier readiness includes proof of training, storage and risk assessment, not just the device itself. Keep watching the 31 Dec and 2 Jan outcomes; the crowd-control thread stays parked until 11 Jan.
 
 ## Repo conflicts and flags
 - roadmap.md still says Pocket Factory sole focus (13 Nov). Conflicts with the gadgets lead and with the ARESA exit.
 - UK less-lethal: WIRED says Mar 2027; tender says Nov 2027. Still unresolved.
-- HQ morning and evening runs missing since 5 Dec (twenty-fourth day).
+- HQ morning and evening runs missing since 5 Dec (twenty-fifth day). Only the midday run commits.
 - parked.md revisit dates are stale next to the 11 Jan defaults. Not edited.
 - My memory says Oscar paused the Oscar's Digest routines on 22 Dec, yet page 2 keeps being written. Vela to confirm whether the digest is still built.
-- Process note: today's research and layout were done in this run, not by a background worker, to make the 05:55 deadline.
