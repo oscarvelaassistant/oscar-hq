@@ -45,7 +45,7 @@ Real path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders,
 ## Tasks and due dates
 - Due today (Wed 30 Dec): nothing hard-dated. UK Home Office less-lethal framework bids closed 00:59 Madrid today (watch only).
 - Thu 31 Dec: Adeslas quote expires. New Year's Eve public-order deployment in France (watch only).
-- Fri 1 Jan: Belgium less-lethal pilot starts (watch only).
+- Fri 1 Jan: Belgium less-lethal pilot nominally starts; Antwerp not cleared for New Year (watch only, see The street).
 - Sat 2 Jan: Paris "uprising" call after the 26 Dec arrests (watch only).
 - Mon 4 Jan: roadmap rewrite (held).
 - Mon 11 Jan: parked revisits.
