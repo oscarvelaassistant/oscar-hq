@@ -1,72 +1,69 @@
-# Innovator morning brief, Thursday 31 December 2026
+# Innovator morning brief, Friday 1 January 2027
 
-Written about 05:40 Madrid. Times Europe/Madrid. Covers the Wed 30 Dec brief (commit 5a1fa04) to now.
+Written about 05:45 Madrid. Times Europe/Madrid. Covers the Thu 31 Dec brief (commit fee5c66) to now.
 
 ## Where we are
-ARESA ended Tue 22 Dec. Gadgets still leads. No reply to yesterday's brief, so its defaults stand: catalogue v0.2 stays a draft and moves to Mon 4 Jan beside the roadmap rewrite. Nothing spent. Quiet day: New Year's Eve.
+ARESA ended Tue 22 Dec. Gadgets still leads. No reply to yesterday's brief, so its defaults stand: the one-line goal "Gadgets first: lock v0.2, get one prototype, take pre-orders, no spend" is the working assumption for the Mon 4 Jan rewrite; ARESA IP stays open to 4 Jan; Eloy's AI day is parked to Mon 11 Jan. Nothing spent. Quiet day: New Year's Day.
 
 ## Open questions
-- What is the post-ARESA plan, in one line? roadmap.md still says Pocket Factory sole focus (13 Nov). Rewrite held to Mon 4 Jan.
+- Is the working goal line right? It is mine until you change it.
 - Catalogue v0.2: who pays for relay and live talk? Do Cameo and Dawn keep their names?
 - ARESA exit IP and non-compete: still nothing in writing that I have found.
-- What came out of Eloy's AI day on 28 Dec? Still nothing recorded.
 - Startup credits: ten questions open since 5 Dec.
 - Market-sizing AI side project: continue, or keep it archived? Not said.
 
 ## Roadmap progress
-Real path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders, then the angel. No step moved since yesterday. The written roadmap is still the old Pocket Factory one.
+Working path: catalogue v0.2, style and ideas, a maker prototypes each, pre-orders, then the angel. No step moved since yesterday. roadmap.md is still the old Pocket Factory file; rewrite Mon 4 Jan.
 
 ## Done since yesterday's brief
-- Wed 30 Dec 05:29: morning brief published (commits 984bdd1, 5a1fa04). No reply; defaults applied.
-- Wed 30 Dec midday: HQ run found nothing new (commit 1c6d8d4; HUB note "HQ report 2026-12-30 midday").
-- Wed 30 Dec 19:00: nothing came in, nothing sent.
+- Thu 31 Dec 05:30: morning brief published (commit fee5c66). No reply; defaults applied.
+- Thu 31 Dec midday: HQ run found nothing new (commit 0da0ace).
+- Thu 31 Dec 19:00: nothing came in, nothing sent.
 - brainstorm.md: no new entries since 29 Dec.
 
 ## Threads in play
 | Thread | State | Next | Source |
 |:-|:-|:-|:-|
-| Roadmap rewrite | 13 Nov Pocket Factory file | One-line goal today; rewrite Mon 4 Jan | roadmap.md |
+| Roadmap rewrite | Working goal line set by default | Rewrite Mon 4 Jan | roadmap.md; brief 31 Dec |
 | Catalogue v0.2 | Draft, two calls open | Mon 4 Jan, 10 min | vault, Catalogue folder; brief 30 Dec |
-| ARESA exit | Done 22 Dec; IP/non-compete unverified | Written confirmation, you send | exit email 17 Dec |
-| Eloy AI day | 28 Dec, no notes | Two lines or park | brief 28 Dec |
-| Startup credits | Ten questions open | Your answers | chat 5 Dec |
+| ARESA exit | Done 22 Dec; IP/non-compete unverified | Email you send Mon 4 Jan | exit email 17 Dec |
+| Startup credits | Ten questions open | Decide today | chat 5 Dec |
+| Market-sizing AI | Archived, unsaid | Decide today | brainstorm 26 Dec |
+| Eloy AI day | Parked by default | Mon 11 Jan | brief 31 Dec |
 | Angel introductions | Unpicked | After v0.2 and exit check | Claude answer 11 Dec |
-| Agent tooling | Persona-pair paper logged only | None | brainstorm 29 Dec |
 | Agent status gadgets | MX Keypad, fusehacks deck, traffic light | v0.3 list | brainstorm 1, 7, 28 Dec |
-| Design tooling | find-references, Unslop, Impeccable | Use on renders | brainstorm 17 and 21 Dec |
-| Renders, e-ink keychain | Midjourney V9 to try; keychain held | After v0.2 lock | brainstorm 11 and 12 Dec |
+| Design tooling, renders | Unslop, Impeccable, Midjourney V9 | After v0.2 lock | brainstorm 11, 17, 21 Dec |
 | Marketing coffee | Cristina, no chase | When v0.2 locked | brief 14 Dec |
-| Market-sizing AI, Sculta 3D | Unsaid / not installed | Your call | brainstorm 26 and 27 Dec |
 | PersonalPress, Trading bot with Paul | No activity | Status unknown | workstream notes |
-| pstack, EMG wristband, screenless device, R-T-SAN, roles, Powerhouse, sensor, crowd control, ZecTrix Note | Parked | Mon 11 Jan | defaults 14 and 18 Dec |
+| pstack, EMG wristband, screenless device, R-T-SAN, roles, Powerhouse, sensor, crowd control, ZecTrix Note, Sculta 3D | Parked | Mon 11 Jan | defaults 14 and 18 Dec |
 
 ## Tasks and due dates
-- Due today (Thu 31 Dec): Adeslas quote expires (personal admin, Vela's side). New Year's Eve public-order deployment in France (watch only).
-- Fri 1 Jan: Belgium less-lethal pilot nominal start; Antwerp file not cleared (watch only).
+- Due today (Fri 1 Jan): Belgium less-lethal pilot nominal start, postponed per RTL Info 29 Dec (watch only). France NYE figures due from the Interior Ministry (watch only).
 - Sat 2 Jan: Paris "uprising" call after the 26 Dec arrests (watch only).
-- Mon 4 Jan: roadmap rewrite and catalogue v0.2 calls.
-- Mon 11 Jan: parked revisits.
-- Overdue: catalogue v0.2 calls since 15 Dec (seventeenth day).
+- Mon 4 Jan: roadmap rewrite, catalogue v0.2 calls, ARESA IP email.
+- Mon 11 Jan: parked revisits, Eloy.
+- Overdue: catalogue v0.2 calls since 15 Dec (eighteenth day).
 
 ## Decide today (you pick the focus)
-1. Write the one-line post-ARESA goal today? Pick: yes, 5 min at 07:00. My proposed line (opinion): "Gadgets first: lock v0.2, get one prototype, take pre-orders, no spend." It turns Monday's rewrite into a 30 min edit instead of a blank page. Default if no answer by 19:00: that line is used as the working assumption for Mon 4 Jan. Reversible.
-2. ARESA IP and non-compete: ask for written confirmation? Pick: yes, one email you send Mon 4 Jan, 10 min. Anything you prototype in gadgets sits on top of this. Default: stays open, revisit Mon 4 Jan. Reversible.
-3. Eloy's AI day: write two lines or park it? Pick: park it. Nine days without notes says it was not decisive for the venture. Default: parked to Mon 11 Jan. Reversible.
+1. Startup credits: answer the ten questions or park them? Pick: park to Mon 11 Jan. Credits only matter once there is something to build on, and the roadmap is not rewritten yet. Default if no answer by 19:00: parked to 11 Jan. Reversible.
+2. Market-sizing AI side project: continue or keep archived? Pick: keep archived. It competes with v0.2 for the same hours and no one asked for it. Default: archived, revisit 11 Jan. Reversible.
+3. The working goal line: keep it for Monday? Pick: keep it. Changing it costs 2 min any time before the rewrite. Default: kept. Reversible.
 
-Pattern I see (with dates): catalogue v0.2 has been the side item or top item in every brief since 15 Dec and has slipped each time. It now shares Mon 4 Jan with the roadmap. If it slips again on 4 Jan, I will ask whether v0.2 is still the gate.
+Pattern I see (with dates): catalogue v0.2 has slipped every day since 15 Dec. It and the roadmap both land on Mon 4 Jan. If it slips again, I ask whether v0.2 is still the gate.
 
-Top item rotated: yesterday's top was catalogue v0.2. Today's is the one-line goal for the roadmap.
+Top item rotated: yesterday's top was the one-line goal. Today's is startup credits.
 
 ## The street (France first)
-- France, national: 90,000 police and gendarmes are mobilised for New Year's Eve. Interior minister Laurent Nuñez's 22 Dec note to prefects cites a "particularly high" terrorist threat and recent calls for lone attacks naming France; forces are also preparing for looting and possible urban violence. Source: Le Figaro, 30 Dec 2026 (https://www.lefigaro.fr/actualite-france/nouvel-an-90-000-policiers-et-gendarmes-mobilises-pour-securiser-le-reveillon-20261230); same figure on franceinfo (https://www.franceinfo.fr/monde/nouvel-an-2026/reveillon-du-nouvel-an-la-france-sous-haute-securite-90-000-policiers-et-gendarmes-sur-le-pont_7714363.html).
-- France, riots: former Paris police prefect Didier Lallement will sit as an expert on the "commission de qualification des émeutes". Source: Le Monde Société front page, 31 Dec 2026 edition (https://www.lemonde.fr/societe/). I only saw the headline and teaser, not the full article, so I do not know the commission's remit yet.
-- Belgium, less-lethal: the pilot is postponed; Antwerp's pepperball file was not approved for New Year. Source: RTL Info, 29 Dec 2026 (https://www.rtl.be/actu/belgique/societe/la-raison-est-enfin-revenue-pas-darmes-letalite-reduite-pour-les-policiers-la/2026-12-29/article/811367). No change since yesterday.
+- France, NYE baseline: last year's night (31 Dec 2025 to 1 Jan 2026) saw 1,173 vehicles burned versus 984 the year before, and 505 arrests. Sources: franceinfo, 1 Jan 2026 (https://www.franceinfo.fr/monde/nouvel-an-2026/le-ministere-de-l-interieur-recense-1-173-vehicules-brules-en-france-lors-de-la-nuit-de-la-saint-sylvestre-contre-984-lors-de-la-precedente_7714996.html); CNews, 1 Jan 2026 (https://www.cnews.fr/france/2026-01-01/reveillon-du-nouvel-le-bilan-des-incidents-qui-ont-emaille-la-nuit-de-la-saint). This year's figures were not published when I wrote this; 90,000 police and gendarmes were deployed (Le Figaro, 30 Dec 2026).
+- France, riots: Didier Lallement, former Paris police prefect, was named expert on the "commission de qualification des émeutes" by an arrêté of 29 Dec 2026. LCP ties the commission to the "garantie émeutes", the riot damage insurance guarantee. Sources: Le Monde, 30 Dec 2026 (https://www.lemonde.fr/societe/article/2026/12/30/didier-lallement-ancien-prefet-de-police-de-paris-siegera-en-tant-qu-expert-a-la-commission-de-qualification-des-emeutes_6826642_3224.html); LCP (https://lcp.fr/actualites/garantie-emeutes-l-ex-prefet-didier-lallement-nomme-membre-de-la-commission-dediee). I read headlines and teasers only.
+- Belgium, less-lethal: pilot postponed; Antwerp pepperball file not approved for New Year. Source: RTL Info, 29 Dec 2026. No change.
 - No new French LBD or grenade procurement found in the last 24 hours.
-My read (opinion): a riot "qualification" commission could matter for insurers and for how equipment buys get justified. Worth one read on 11 Jan when crowd control comes off the park.
+My read (opinion): if the commission decides which nights count as riots for insurance, the annual NYE car count becomes a money number, not just a headline. Worth one read on 11 Jan.
 
 ## Repo conflicts and flags
-- roadmap.md still says Pocket Factory sole focus (13 Nov). Conflicts with the gadgets lead and with the ARESA exit.
+- roadmap.md still says Pocket Factory sole focus (13 Nov). Conflicts with the gadgets lead and the ARESA exit.
 - UK less-lethal: WIRED says Mar 2027; tender says Nov 2027. Still unresolved.
-- HQ morning and evening runs missing since 5 Dec (twenty-sixth day). Only the midday run commits.
+- HQ morning and evening runs missing since 5 Dec (twenty-seventh day). Only the midday run commits.
 - parked.md revisit dates are stale next to the 11 Jan defaults. Not edited.
-- My memory says Oscar paused the Oscar's Digest routines on 22 Dec, yet page 2 keeps being written. Vela to confirm whether the digest is still built.
+- Lallement date: Le Monde dates the article 30 Dec; yesterday's brief cited it as 31 Dec. Corrected here.
+- My memory says Oscar paused the Oscar's Digest routines on 22 Dec, yet page 2 keeps being written. Vela to confirm.
